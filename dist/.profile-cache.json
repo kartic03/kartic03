@@ -27,14 +27,14 @@
   "hireable": null,
   "bio": null,
   "twitter_username": null,
-  "public_repos": 9,
+  "public_repos": 10,
   "public_gists": 0,
   "followers": 1,
   "following": 0,
   "created_at": "2024-10-21T08:16:00Z",
   "updated_at": "2026-10-27T06:04:26Z"
  },
- "repo_count": 9,
+ "repo_count": 10,
  "totals": {
   "Jupyter Notebook": 425943,
   "Python": 3286012,
