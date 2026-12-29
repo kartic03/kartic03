@@ -25,23 +25,8 @@
   "lang": "Python"
  },
  {
-  "name": "ppmi-csf-cognitive-decline",
-  "desc": "",
-  "lang": "Python"
- },
- {
   "name": "eeg-fm-shortcut-audit",
   "desc": "Preregistered, equivalence-tested protocol for auditing acquisition shortcuts in frozen EEG foundation models. Code only; gated clinical data not redistributed.",
-  "lang": "Python"
- },
- {
-  "name": "DBS-Candidacy-Screening",
-  "desc": "",
-  "lang": "Python"
- },
- {
-  "name": "DBS-BBB-Multimodal-Fusion",
-  "desc": "",
   "lang": "Python"
  }
 ]
